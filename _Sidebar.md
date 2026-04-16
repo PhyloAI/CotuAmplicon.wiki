@@ -21,8 +21,14 @@
 - [[11.-Decision-trees]]
 - [[09.-FAQ]]
 
-### Advanced
+### Operations
 - [[15.-Using-demo-data]]
 - [[16.-Running-on-a-server]]
 - [[17.-Updating-the-workflow]]
 - [[18.-Release-notes-and-versioning]]
+- [[21.-Known-limitations]]
+
+### Future extensions
+- [[19.-BLAST-workflow]]
+- [[20.-Building-a-reference-database]]
+- [[22.-Case-studies]]
