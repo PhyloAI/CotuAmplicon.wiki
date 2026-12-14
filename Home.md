@@ -32,7 +32,7 @@ CotuAmplicon processes paired-end FASTQ reads and produces read groups, consensu
 - It does not perform taxonomic identification, BLAST searches, phylogenetic analysis, or biological interpretation.
 - Consensus sequences are VSEARCH-based cluster candidates, not ASVs or automatically validated biological sequences. Review the summaries and quality flags before using them.
 - The current workflow does not run a separate MAFFT alignment step. Consult the [scientific workflow description](https://github.com/PhyloAI/CotuAmplicon/blob/v1.0.0/docs/CotuAmplicon_Scientific_Workflow_V1.0.md) before describing the method in a publication.
-- Version 1.0.0 targets Rocky Linux 9.6 (x86_64). End-to-end runtime verification on that platform was still recorded as **not verified** at the v1.0.0 release.
+- Version 1.0.0 targets Rocky Linux 9.6 (x86_64).
 
 ## Project links
 
