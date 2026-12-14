@@ -1,73 +1,42 @@
-# CotuAmplicon Wiki
+# CotuAmplicon
 
-Welcome to the CotuAmplicon Wiki.
+**A simple workflow for processing tagged Illumina amplicon reads.**
 
-This wiki is designed as the **complete operational manual** for CotuAmplicon. The goal is that a new user can follow this wiki step by step and run the workflow independently, without needing additional explanations from the development team.
+CotuAmplicon processes paired-end FASTQ reads and produces read groups, consensus-sequence candidates, and summary files that help you check the analysis.
 
-## What this wiki is for
+## Use CotuAmplicon in five steps
 
-This wiki is not only a supplement to the repository.
+1. [Install the software](01.-Installation)
+2. [Prepare your input files](02.-Prepare-your-inputs)
+3. [Run the pipeline](03.-Run-the-pipeline)
+4. [Check your results](04.-Understand-the-results)
+5. [Fix common problems](05.-Troubleshooting)
 
-It is intended to be:
+## What you need
 
-- a full user manual
-- a step-by-step operational guide
-- a troubleshooting handbook
-- a parameter interpretation guide
-- a workflow decision tree
-- a place to document real-world edge cases
+- Paired-end Illumina reads (`R1` and `R2`)
+- A barcode table (`barcode.csv`)
+- A primer table (`primer.csv`)
+- Rocky Linux 9.6, x86_64
 
-## Who this wiki is for
+## What you get
 
-This wiki is written for:
+- FASTQ files grouped by sample and locus
+- Consensus-sequence candidates in FASTA format
+- Tables showing how reads were classified
+- A run record containing the command, software versions, logs, and checksums
 
-- new GitHub users
-- new Linux command-line users
-- new CotuAmplicon users
-- collaborators who need to run the workflow without direct help
-- community users working with tagged Illumina paired-end amplicon data
+## Important to know
 
-## How to use this wiki
+- CotuAmplicon is designed for tagged amplicon reads with the structure **barcode + linker + primer + target**.
+- It does not perform taxonomic identification, BLAST searches, phylogenetic analysis, or biological interpretation.
+- Consensus sequences are VSEARCH-based cluster candidates, not ASVs or automatically validated biological sequences. Review the summaries and quality flags before using them.
+- The current workflow does not run a separate MAFFT alignment step. Consult the [scientific workflow description](https://github.com/PhyloAI/CotuAmplicon/blob/v1.0.0/docs/CotuAmplicon_Scientific_Workflow_V1.0.md) before describing the method in a publication.
+- Version 1.0.0 targets Rocky Linux 9.6 (x86_64). End-to-end runtime verification on that platform was still recorded as **not verified** at the v1.0.0 release.
 
-If you are using CotuAmplicon for the first time, read the pages in this order:
+## Project links
 
-1. [[01.-What-CotuAmplicon-is]]
-2. [[02.-Before-you-start]]
-3. [[03.-Installation]]
-4. [[04.-Input-files]]
-5. [[05.-Quick-start]]
-6. [[06.-Full-step-by-step-workflow]]
-7. [[07.-Understanding-the-outputs]]
-8. [[08.-Troubleshooting]]
-9. [[09.-FAQ]]
-
-If your workflow failed, go directly to:
-
-- [[08.-Troubleshooting]]
-- [[10.-Error-index]]
-- [[11.-Decision-trees]]
-
-## Core principle
-
-This wiki assumes that real amplicon datasets are often imperfect.
-
-It therefore documents not only the ideal workflow, but also:
-
-- barcode-missing reads
-- malformed barcode structures
-- primer-detection failure
-- directory and environment errors
-- software dependency problems
-- confusing but common output patterns
-
-## Repository and wiki roles
-
-The repository README should stay short and project-facing.
-
-This wiki is where long-form, detailed, step-by-step documentation belongs.
-
-## Recommended maintenance policy
-
-Whenever a new issue appears in a real project, add it to the relevant wiki page rather than leaving the solution in private chat history.
-
-This keeps the wiki useful as a living manual.
+- [GitHub repository](https://github.com/PhyloAI/CotuAmplicon)
+- [README](https://github.com/PhyloAI/CotuAmplicon/blob/v1.0.0/README.md)
+- [Scientific workflow description](https://github.com/PhyloAI/CotuAmplicon/blob/v1.0.0/docs/CotuAmplicon_Scientific_Workflow_V1.0.md)
+- License: MIT
