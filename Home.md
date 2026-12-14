@@ -1,6 +1,6 @@
 # CotuAmplicon
 
-**A simple workflow for processing tagged Illumina amplicon reads.**
+**A workflow for processing tagged Illumina amplicon reads.**
 
 CotuAmplicon processes paired-end FASTQ reads and produces read groups, consensus-sequence candidates, and summary files that help you check the analysis.
 
